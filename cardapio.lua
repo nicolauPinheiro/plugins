@@ -2,7 +2,7 @@
 -- @commands: cardapio
 -- @global: false
 
-local CARDAPIO_URL = "https://seusite.com/cardapio.jpg"
+local CARDAPIO_URL = "https://questaocerta.com.br/cardapio/cardapio.jpeg"
 
 function on_command(msg)
 
